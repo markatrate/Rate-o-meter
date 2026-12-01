@@ -1,11 +1,11 @@
 {
- "dataAsOf": "Fri, Nov 27, 2026 \u00b7 11 PM ET",
+ "dataAsOf": "Mon, Nov 30, 2026 \u00b7 9 PM ET",
  "numTag": "LIVE \u00b7 AUTO-UPDATED",
  "bigNums": [
   {
    "k": "TODAY\u2019S MORTGAGE RATE",
    "sub": "30-yr fixed \u00b7 Mortgage News Daily",
-   "v": "7.29",
+   "v": "7.31",
    "unit": "%",
    "hot": false
   },
@@ -18,8 +18,8 @@
   },
   {
    "k": "10-YR TREASURY",
-   "sub": "What mortgage rates track",
-   "v": "4.81",
+   "sub": "What mortgage rates track \u00b7 11/27",
+   "v": "4.94",
    "unit": "%",
    "hot": false
   },
@@ -32,9 +32,9 @@
   }
  ],
  "rateChart": {
-  "latest": "7.29%",
-  "latestLabel": "TODAY: 7.29%",
-  "asOf": "Nov 27, 11 PM ET",
+  "latest": "7.31%",
+  "latestLabel": "TODAY: 7.31%",
+  "asOf": "Nov 30, 9 PM ET",
   "series": [
    [
     "2025-09-03",
@@ -487,6 +487,10 @@
    [
     "2026-11-27",
     7.29
+   ],
+   [
+    "2026-11-30",
+    7.31
    ]
   ],
   "events": [
@@ -576,17 +580,17 @@
    },
    {
     "k": "12-MO CHANGE",
-    "v": "+0.80",
+    "v": "+0.82",
     "s": "POINTS",
     "rd": false
    }
   ]
  },
  "oil": {
-  "price": "$96.67",
+  "price": "$82.24",
   "narrative": "The Iran conflict and OPEC supply cuts are keeping oil above <b>$90</b>. Pricey oil makes everything cost more \u2014 and that keeps rates up. <b>Oil down = rates breathe. Oil up = rates climb.</b>",
   "chain": [
-   "OIL $90+",
+   "OIL $80+",
    "PRICES RISE",
    "FED STAYS TOUGH",
    "RATES UP"
@@ -660,9 +664,10 @@
    "needle": 68,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "Rates ticked up to 7.29% ahead of the Fed decision Dec 9.",
+   "line": "Rates ticked up to 7.31% ahead of the Fed decision Dec 9.",
    "flips": [
-    "<b>7.29%</b> \u2014 up 0.03 today (Mortgage News Daily)."
+    "<b>7.31%</b> \u2014 up 0.02 today (Mortgage News Daily).",
+    "<b>Oil at $82</b> \u2014 pricey oil feeds inflation."
    ]
   },
   "week": {
