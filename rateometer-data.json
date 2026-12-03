@@ -1,11 +1,11 @@
 {
- "dataAsOf": "Wed, Dec 2, 2026 \u00b7 6 AM ET",
+ "dataAsOf": "Thu, Dec 3, 2026 \u00b7 10 AM ET",
  "numTag": "LIVE \u00b7 AUTO-UPDATED",
  "bigNums": [
   {
    "k": "TODAY\u2019S MORTGAGE RATE",
    "sub": "30-yr fixed \u00b7 Mortgage News Daily",
-   "v": "7.41",
+   "v": "7.45",
    "unit": "%",
    "hot": false
   },
@@ -18,8 +18,8 @@
   },
   {
    "k": "10-YR TREASURY",
-   "sub": "What mortgage rates track \u00b7 11/30",
-   "v": "4.93",
+   "sub": "What mortgage rates track \u00b7 12/1",
+   "v": "5.06",
    "unit": "%",
    "hot": false
   },
@@ -32,9 +32,9 @@
   }
  ],
  "rateChart": {
-  "latest": "7.41%",
-  "latestLabel": "TODAY: 7.41%",
-  "asOf": "Dec 2, 6 AM ET",
+  "latest": "7.45%",
+  "latestLabel": "TODAY: 7.45%",
+  "asOf": "Dec 3, 10 AM ET",
   "series": [
    [
     "2025-09-03",
@@ -495,6 +495,10 @@
    [
     "2026-12-02",
     7.41
+   ],
+   [
+    "2026-12-03",
+    7.45
    ]
   ],
   "events": [
@@ -584,17 +588,17 @@
    },
    {
     "k": "12-MO CHANGE",
-    "v": "+0.92",
+    "v": "+0.96",
     "s": "POINTS",
     "rd": false
    }
   ]
  },
  "oil": {
-  "price": "$82.24",
+  "price": "$86.72",
   "narrative": "The Iran conflict and OPEC supply cuts are keeping oil above <b>$90</b>. Pricey oil makes everything cost more \u2014 and that keeps rates up. <b>Oil down = rates breathe. Oil up = rates climb.</b>",
   "chain": [
-   "OIL $80+",
+   "OIL $85+",
    "PRICES RISE",
    "FED STAYS TOUGH",
    "RATES UP"
@@ -668,17 +672,17 @@
    "needle": 68,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "Rates ticked up to 7.41% ahead of the Fed decision Dec 9.",
+   "line": "Rates ticked up to 7.45% ahead of the Fed decision Wednesday.",
    "flips": [
-    "<b>7.41%</b> \u2014 up 0.10 today (Mortgage News Daily).",
-    "<b>Oil at $82</b> \u2014 pricey oil feeds inflation."
+    "<b>7.45%</b> \u2014 up 0.04 today (Mortgage News Daily).",
+    "<b>Oil at $87</b> \u2014 pricey oil feeds inflation."
    ]
   },
   "week": {
    "needle": 55,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "Quiet week \u2014 the next big number is the Fed decision on Dec 9.",
+   "line": "The fed decision Wednesday decides this week.",
    "flips": [
     "<b>Prices cool</b> \u2192 rates come down.",
     "<b>Prices hot</b> \u2192 rates push toward 7%.",
