@@ -1,11 +1,11 @@
 {
- "dataAsOf": "Thu, Dec 3, 2026 \u00b7 10 AM ET",
+ "dataAsOf": "Fri, Dec 4, 2026 \u00b7 4 AM ET",
  "numTag": "LIVE \u00b7 AUTO-UPDATED",
  "bigNums": [
   {
    "k": "TODAY\u2019S MORTGAGE RATE",
    "sub": "30-yr fixed \u00b7 Mortgage News Daily",
-   "v": "7.45",
+   "v": "7.44",
    "unit": "%",
    "hot": false
   },
@@ -18,8 +18,8 @@
   },
   {
    "k": "10-YR TREASURY",
-   "sub": "What mortgage rates track \u00b7 12/1",
-   "v": "5.06",
+   "sub": "What mortgage rates track \u00b7 12/2",
+   "v": "5.07",
    "unit": "%",
    "hot": false
   },
@@ -32,9 +32,9 @@
   }
  ],
  "rateChart": {
-  "latest": "7.45%",
-  "latestLabel": "TODAY: 7.45%",
-  "asOf": "Dec 3, 10 AM ET",
+  "latest": "7.44%",
+  "latestLabel": "TODAY: 7.44%",
+  "asOf": "Dec 4, 4 AM ET",
   "series": [
    [
     "2025-09-03",
@@ -499,6 +499,10 @@
    [
     "2026-12-03",
     7.45
+   ],
+   [
+    "2026-12-04",
+    7.44
    ]
   ],
   "events": [
@@ -588,7 +592,7 @@
    },
    {
     "k": "12-MO CHANGE",
-    "v": "+0.96",
+    "v": "+0.95",
     "s": "POINTS",
     "rd": false
    }
@@ -672,9 +676,9 @@
    "needle": 68,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "Rates ticked up to 7.45% ahead of the Fed decision Wednesday.",
+   "line": "A little relief: rates eased to 7.44% ahead of the Fed decision Wednesday.",
    "flips": [
-    "<b>7.45%</b> \u2014 up 0.04 today (Mortgage News Daily).",
+    "<b>7.44%</b> \u2014 down 0.01 today (Mortgage News Daily).",
     "<b>Oil at $87</b> \u2014 pricey oil feeds inflation."
    ]
   },
