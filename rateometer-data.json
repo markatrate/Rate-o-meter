@@ -1,11 +1,11 @@
 {
- "dataAsOf": "Tue, Dec 8, 2026 \u00b7 7 PM ET",
+ "dataAsOf": "Wed, Dec 9, 2026 \u00b7 10 PM ET",
  "numTag": "LIVE \u00b7 AUTO-UPDATED",
  "bigNums": [
   {
    "k": "TODAY\u2019S MORTGAGE RATE",
    "sub": "30-yr fixed \u00b7 Mortgage News Daily",
-   "v": "7.35",
+   "v": "7.33",
    "unit": "%",
    "hot": false
   },
@@ -32,9 +32,9 @@
   }
  ],
  "rateChart": {
-  "latest": "7.35%",
-  "latestLabel": "TODAY: 7.35%",
-  "asOf": "Dec 8, 7 PM ET",
+  "latest": "7.33%",
+  "latestLabel": "TODAY: 7.33%",
+  "asOf": "Dec 9, 10 PM ET",
   "series": [
    [
     "2025-09-03",
@@ -511,6 +511,10 @@
    [
     "2026-12-08",
     7.35
+   ],
+   [
+    "2026-12-09",
+    7.33
    ]
   ],
   "events": [
@@ -600,7 +604,7 @@
    },
    {
     "k": "12-MO CHANGE",
-    "v": "+0.86",
+    "v": "+0.84",
     "s": "POINTS",
     "rd": false
    }
@@ -684,17 +688,16 @@
    "needle": 68,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "Rates are holding at 7.35% \u2014 all eyes on the Fed decision tomorrow.",
+   "line": "A little relief: rates eased to 7.33% ahead of the Fed decision today.",
    "flips": [
-    "<b>7.35%</b> \u2014 flat today (Mortgage News Daily).",
-    "<b>Oil at $87</b> \u2014 pricey oil feeds inflation."
+    "<b>7.33%</b> \u2014 down 0.02 today (Mortgage News Daily)."
    ]
   },
   "week": {
    "needle": 55,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "The fed decision tomorrow decides this week.",
+   "line": "The fed decision today decides this week.",
    "flips": [
     "<b>Prices cool</b> \u2192 rates come down.",
     "<b>Prices hot</b> \u2192 rates push toward 7%.",
