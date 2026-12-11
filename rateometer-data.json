@@ -1,5 +1,5 @@
 {
- "dataAsOf": "Wed, Dec 9, 2026 \u00b7 10 PM ET",
+ "dataAsOf": "Fri, Dec 11, 2026 \u00b7 1 AM ET",
  "numTag": "LIVE \u00b7 AUTO-UPDATED",
  "bigNums": [
   {
@@ -18,8 +18,8 @@
   },
   {
    "k": "10-YR TREASURY",
-   "sub": "What mortgage rates track \u00b7 12/7",
-   "v": "5.01",
+   "sub": "What mortgage rates track \u00b7 12/9",
+   "v": "4.92",
    "unit": "%",
    "hot": false
   },
@@ -34,7 +34,7 @@
  "rateChart": {
   "latest": "7.33%",
   "latestLabel": "TODAY: 7.33%",
-  "asOf": "Dec 9, 10 PM ET",
+  "asOf": "Dec 11, 1 AM ET",
   "series": [
    [
     "2025-09-03",
@@ -515,6 +515,10 @@
    [
     "2026-12-09",
     7.33
+   ],
+   [
+    "2026-12-11",
+    7.33
    ]
   ],
   "events": [
@@ -611,10 +615,10 @@
   ]
  },
  "oil": {
-  "price": "$86.72",
+  "price": "$84.21",
   "narrative": "The Iran conflict and OPEC supply cuts are keeping oil above <b>$90</b>. Pricey oil makes everything cost more \u2014 and that keeps rates up. <b>Oil down = rates breathe. Oil up = rates climb.</b>",
   "chain": [
-   "OIL $85+",
+   "OIL $80+",
    "PRICES RISE",
    "FED STAYS TOUGH",
    "RATES UP"
@@ -688,9 +692,10 @@
    "needle": 68,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "A little relief: rates eased to 7.33% ahead of the Fed decision today.",
+   "line": "Rates are holding at 7.33%.",
    "flips": [
-    "<b>7.33%</b> \u2014 down 0.02 today (Mortgage News Daily)."
+    "<b>7.33%</b> \u2014 flat today (Mortgage News Daily).",
+    "<b>Oil at $84</b> \u2014 pricey oil feeds inflation."
    ]
   },
   "week": {
