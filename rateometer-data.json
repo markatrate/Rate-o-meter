@@ -1,5 +1,5 @@
 {
- "dataAsOf": "Sat, Dec 12, 2026 \u00b7 1 AM ET",
+ "dataAsOf": "Tue, Dec 15, 2026 \u00b7 5 AM ET",
  "numTag": "LIVE \u00b7 AUTO-UPDATED",
  "bigNums": [
   {
@@ -34,7 +34,7 @@
  "rateChart": {
   "latest": "7.25%",
   "latestLabel": "TODAY: 7.25%",
-  "asOf": "Dec 12, 1 AM ET",
+  "asOf": "Dec 15, 5 AM ET",
   "series": [
    [
     "2025-09-03",
@@ -523,6 +523,10 @@
    [
     "2026-12-12",
     7.25
+   ],
+   [
+    "2026-12-15",
+    7.25
    ]
   ],
   "events": [
@@ -696,9 +700,9 @@
    "needle": 68,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "A little relief: rates eased to 7.25%.",
+   "line": "Rates are holding at 7.25%.",
    "flips": [
-    "<b>7.25%</b> \u2014 down 0.08 today (Mortgage News Daily)."
+    "<b>7.25%</b> \u2014 flat today (Mortgage News Daily)."
    ]
   },
   "week": {
