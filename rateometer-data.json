@@ -1,5 +1,5 @@
 {
- "dataAsOf": "Wed, Dec 16, 2026 \u00b7 10 PM ET",
+ "dataAsOf": "Thu, Dec 17, 2026 \u00b7 1 PM ET",
  "numTag": "LIVE \u00b7 AUTO-UPDATED",
  "bigNums": [
   {
@@ -34,7 +34,7 @@
  "rateChart": {
   "latest": "7.25%",
   "latestLabel": "TODAY: 7.25%",
-  "asOf": "Dec 16, 10 PM ET",
+  "asOf": "Dec 17, 1 PM ET",
   "series": [
    [
     "2025-09-03",
@@ -530,6 +530,10 @@
    ],
    [
     "2026-12-16",
+    7.25
+   ],
+   [
+    "2026-12-17",
     7.25
    ]
   ],
