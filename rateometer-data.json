@@ -1,5 +1,5 @@
 {
- "dataAsOf": "Tue, Dec 22, 2026 \u00b7 8 PM ET",
+ "dataAsOf": "Wed, Dec 23, 2026 \u00b7 2 PM ET",
  "numTag": "LIVE \u00b7 AUTO-UPDATED",
  "bigNums": [
   {
@@ -34,7 +34,7 @@
  "rateChart": {
   "latest": "7.41%",
   "latestLabel": "TODAY: 7.41%",
-  "asOf": "Dec 22, 8 PM ET",
+  "asOf": "Dec 23, 2 PM ET",
   "series": [
    [
     "2025-09-03",
@@ -547,6 +547,10 @@
    [
     "2026-12-22",
     7.41
+   ],
+   [
+    "2026-12-23",
+    7.41
    ]
   ],
   "events": [
@@ -720,9 +724,9 @@
    "needle": 68,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "Rates ticked up to 7.41%.",
+   "line": "Rates are holding at 7.41%.",
    "flips": [
-    "<b>7.41%</b> \u2014 up 0.01 today (Mortgage News Daily)."
+    "<b>7.41%</b> \u2014 flat today (Mortgage News Daily)."
    ]
   },
   "week": {
