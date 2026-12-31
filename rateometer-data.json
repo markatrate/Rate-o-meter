@@ -1,11 +1,11 @@
 {
- "dataAsOf": "Wed, Dec 30, 2026 \u00b7 8 PM ET",
+ "dataAsOf": "Thu, Dec 31, 2026 \u00b7 3 PM ET",
  "numTag": "LIVE \u00b7 AUTO-UPDATED",
  "bigNums": [
   {
    "k": "TODAY\u2019S MORTGAGE RATE",
    "sub": "30-yr fixed \u00b7 Mortgage News Daily",
-   "v": "7.44",
+   "v": "7.51",
    "unit": "%",
    "hot": false
   },
@@ -32,9 +32,9 @@
   }
  ],
  "rateChart": {
-  "latest": "7.44%",
-  "latestLabel": "TODAY: 7.44%",
-  "asOf": "Dec 30, 8 PM ET",
+  "latest": "7.51%",
+  "latestLabel": "TODAY: 7.51%",
+  "asOf": "Dec 31, 3 PM ET",
   "series": [
    [
     "2025-09-03",
@@ -571,6 +571,10 @@
    [
     "2026-12-30",
     7.44
+   ],
+   [
+    "2026-12-31",
+    7.51
    ]
   ],
   "events": [
@@ -660,7 +664,7 @@
    },
    {
     "k": "12-MO CHANGE",
-    "v": "+0.95",
+    "v": "+1.02",
     "s": "POINTS",
     "rd": false
    }
@@ -744,9 +748,9 @@
    "needle": 68,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "Rates are holding at 7.44%.",
+   "line": "Rates ticked up to 7.51%.",
    "flips": [
-    "<b>7.44%</b> \u2014 flat today (Mortgage News Daily)."
+    "<b>7.51%</b> \u2014 up 0.07 today (Mortgage News Daily)."
    ]
   },
   "week": {
