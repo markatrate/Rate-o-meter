@@ -1,5 +1,5 @@
 {
- "dataAsOf": "Thu, Dec 31, 2026 \u00b7 9 PM ET",
+ "dataAsOf": "Fri, Jan 1, 2027 \u00b7 3 PM ET",
  "numTag": "LIVE \u00b7 AUTO-UPDATED",
  "bigNums": [
   {
@@ -34,7 +34,7 @@
  "rateChart": {
   "latest": "7.51%",
   "latestLabel": "TODAY: 7.51%",
-  "asOf": "Dec 31, 9 PM ET",
+  "asOf": "Jan 1, 3 PM ET",
   "series": [
    [
     "2025-09-03",
@@ -575,6 +575,10 @@
    [
     "2026-12-31",
     7.51
+   ],
+   [
+    "2027-01-01",
+    7.51
    ]
   ],
   "events": [
@@ -748,16 +752,17 @@
    "needle": 68,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "Rates ticked up to 7.51%.",
+   "line": "Rates are holding at 7.51% \u2014 all eyes on the inflation report Sep 11.",
    "flips": [
-    "<b>7.51%</b> \u2014 up 0.07 today (Mortgage News Daily)."
+    "<b>7.51%</b> \u2014 flat today (Mortgage News Daily).",
+    "<b>Sep 11:</b> the inflation report decides the Fed."
    ]
   },
   "week": {
    "needle": 55,
    "verdict": "HIGHER",
    "hi": true,
-   "line": "The fed decision today decides this week.",
+   "line": "Quiet week \u2014 the next big number is the inflation report on Sep 11.",
    "flips": [
     "<b>Prices cool</b> \u2192 rates come down.",
     "<b>Prices hot</b> \u2192 rates push toward 7%.",
